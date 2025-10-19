@@ -28,13 +28,13 @@ export default function LeadershipMessages() {
               <div className="flex flex-col items-center text-center mb-6">
                 <Image 
                   src="/about/1about.jpeg"
-                  alt="Colonel Ahmad Khan - Director"
+                  alt="Col. (R) Ahmad Khan - Director"
                   width={120}
                   height={120}
                   className="rounded-full object-cover mb-4 border-4 border-brand-primary-100"
                 />
                 <h3 className="text-xl font-bold text-brand-secondary-500 mb-2">
-                  Colonel Ahmad Khan
+                  Col. (R) Ahmad Khan
                 </h3>
                 <p className="text-brand-primary-500 font-semibold">
                   Director, Punjab College Jhang
